@@ -20,5 +20,6 @@ class PrimeNumber{
         int n=sc.nextInt();
         boolean result=isPrime(n);
         System.out.println(result);
+        sc.close();
     }
 }
